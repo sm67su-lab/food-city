@@ -1,0 +1,11 @@
+pub mod auth_handler;
+pub mod user_handler;
+pub mod restaurant_handler;
+pub mod menu_handler;
+pub mod cart_handler;
+pub mod order_handler;
+pub mod payment_handler;
+pub mod review_handler;
+pub mod delivery_handler;
+pub mod admin_handler;
+pub mod health_handler;
